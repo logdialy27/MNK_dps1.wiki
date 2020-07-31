@@ -1,1 +1,16 @@
-Welcome to the MNK_dps1 wiki!
+# MNK_dps1
+
+FFXIのモンクのDPSシミュレータ
+
+# ファイル一覧
+
+# ロジック説明
+
+
+# 実行結果
+
+一覧
+
+# 実測結果
+
+一覧
